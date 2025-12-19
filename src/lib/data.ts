@@ -36,8 +36,8 @@ export const categories: Category[] = [
 export const books: Book[] = [
   {
     id: "1",
-    title: "The Midnight Library",
-    author: "Matt Haig",
+    title: "Milk and honey",
+    author: "Rubi Kaur",
     price: 12.99,
     originalPrice: 18.99,
     rating: 4.8,
@@ -63,8 +63,8 @@ export const books: Book[] = [
     description:
       "An easy & proven way to build good habits & break bad ones. Tiny changes, remarkable results.",
     coverImage:
-      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/817HaeblezL._AC_UF1000,1000_QL80_.jpg",
+    pdfUrl: "/pdfs/Atomic_habits.pdf",
     isBestSeller: true,
     isFeatured: true,
   },
@@ -79,8 +79,8 @@ export const books: Book[] = [
     description:
       "A shocking psychological thriller of a woman's act of violence against her husband—and of the therapist obsessed with uncovering her motive.",
     coverImage:
-      "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/81JJPDNlxSL._AC_UF1000,1000_QL80_.jpg",
+    pdfUrl: "/pdfs/The_Silent.pdf",
     isBestSeller: true,
   },
   {
@@ -95,8 +95,8 @@ export const books: Book[] = [
     description:
       "A painfully beautiful first novel that is at once a murder mystery, a coming-of-age narrative, and a celebration of nature.",
     coverImage:
-      "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/81e+mSqZvnL.jpg",
+    pdfUrl: "/pdfs/Where-the-Crawdads-Sing.pdf",
     isFeatured: true,
   },
   {
@@ -110,8 +110,8 @@ export const books: Book[] = [
     description:
       "The landmark bestseller that has helped millions worldwide achieve success through its 13 principles of achievement.",
     coverImage:
-      "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/61IxJuRI39L.jpg",
+    pdfUrl: "/pdfs/Grow_Rich.pdf",
     isNewArrival: true,
   },
   {
@@ -126,8 +126,8 @@ export const books: Book[] = [
     description:
       "A lone astronaut must save the earth from disaster in this propulsive, cinematic thriller.",
     coverImage:
-      "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/81WXoyRUc+L._AC_UF1000,1000_QL80_.jpg",
+    pdfUrl: "/pdfs/Andy_Neir.pdf",
     isNewArrival: true,
     isFeatured: true,
   },
@@ -142,8 +142,8 @@ export const books: Book[] = [
     description:
       "An intimate, powerful, and inspiring memoir by the former First Lady of the United States.",
     coverImage:
-      "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/81KGjsBXQ7L._AC_UF1000,1000_QL80_.jpg",
+    pdfUrl: "/pdfs/Becoming.pdf",
     isBestSeller: true,
   },
   {
@@ -158,8 +158,8 @@ export const books: Book[] = [
     description:
       "A contemporary romance novel with a fake-dating scenario set in the world of academia.",
     coverImage:
-      "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=400&h=600&fit=crop",
-    pdfUrl: "/pdfs/milk-and-honey.pdf",
+      "https://m.media-amazon.com/images/I/81plBFoPgtL.jpg",
+    pdfUrl: "/pdfs/The_Love.pdf",
     isNewArrival: true,
   },
 ];
