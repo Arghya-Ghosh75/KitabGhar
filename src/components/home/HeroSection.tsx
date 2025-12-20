@@ -139,12 +139,12 @@ export const HeroSection = () => {
 
     {/* TEXT COPY 1 */}
     <span className="text-foreground font-bold text-lg md:text-xl lg:text-2xl px-20">
-      🌟 Welcome to FolioVerse • Discover Your Next Favorite Book • Read Anywhere, Anytime • Instant Downloads • Best Prices Guaranteed • Join 50K+ Happy Readers 🌟
+      🌟 Welcome to KitabGhar • Discover Your Next Favorite Book • Read Anywhere, Anytime • Instant Downloads • Best Prices Guaranteed • Join 50K+ Happy Readers 🌟
     </span>
 
     {/* TEXT COPY 2 (exact duplicate) */}
     <span className="text-foreground font-bold text-lg md:text-xl lg:text-2xl px-20">
-      🌟 Welcome to FolioVerse • Discover Your Next Favorite Book • Read Anywhere, Anytime • Instant Downloads • Best Prices Guaranteed • Join 50K+ Happy Readers 🌟
+      🌟 Welcome to KitabGhar • Discover Your Next Favorite Book • Read Anywhere, Anytime • Instant Downloads • Best Prices Guaranteed • Join 50K+ Happy Readers 🌟
     </span>
 
   </div>
